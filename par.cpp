@@ -75,8 +75,6 @@ int main() {
                 }
                 break;
             }
-
-            // --------- Remove Vehicle ---------
             case 2: {
                 cout << "Enter Car Number to remove: ";
                 cin >> carNumber;
@@ -151,4 +149,5 @@ int main() {
     } while (choice != 6);
 
     return 0;
+
 }
